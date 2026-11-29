@@ -170,7 +170,7 @@ const Home = () => {
 
         {isAdmin && (
           <a
-            href="https://web-production-d7f28a.up.railway.app/admin/"
+            href="https://django-production-aa4fa87f.up.railway.app/admin/"
             target="_blank"
             rel="noreferrer"
             className="inline-block mt-6 bg-red-600 text-white px-6 py-3 rounded-lg"

@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { Link } from "react-router-dom";
 import axios from "axios";
 
-const ORDER_API = "https://web-production-d7f28a.up.railway.app/api/orders/my-orders/";
+const ORDER_API = "https://django-production-aa4fa87f.up.railway.app/api/orders/my-orders/";
 
 const MyOrders = () => {
   const [orders, setOrders] = React.useState([]);

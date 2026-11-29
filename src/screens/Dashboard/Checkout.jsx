@@ -16,8 +16,8 @@ import {
 import toast from "react-hot-toast";
 import salePriceFunc from "../../helpers/Func";
 
-const ORDER_API_URL = "https://web-production-d7f28a.up.railway.app/api/orders/create/";
-const IMAGE_BASE_URL = "https://web-production-d7f28a.up.railway.app";
+const ORDER_API_URL = "https://django-production-aa4fa87f.up.railway.app/api/orders/create/";
+const IMAGE_BASE_URL = "https://django-production-aa4fa87f.up.railway.app";
 
 const Checkout = () => {
   const dispatch = useDispatch();

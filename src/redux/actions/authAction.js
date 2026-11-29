@@ -5,7 +5,7 @@ import { fetchCart } from "./cartActions";
 import { clearCart } from "../slices/cartSlice";
 import { authApis } from "../../config/apis";
 
-const BASE_URL = "https://web-production-d7f28a.up.railway.app";
+const BASE_URL = "https://django-production-aa4fa87f.up.railway.app";
 
 // ✅ Auto-check token validity on app start
 export const checkAuth = () => async (dispatch) => {

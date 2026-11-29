@@ -87,6 +87,7 @@ const App = () => {
           <Route path='/products/:id' element={<SingleProduct/>}/>
            <Route path='/unstitchs' element={<Unstitchs/>}/>
            <Route path='/unstitch/:id' element={<SingleUnstitch/>}/>
+           <Route path='/unstitchs/:category' element={<Unstitchs />} />
             <Route path='/login' element={<Login/>}/>
              <Route path='/signup' element={<Signup/>}/>
               <Route path='/cart' element={<Cart/>}/>
@@ -103,7 +104,7 @@ const App = () => {
             <Route path='/order-confirmation' element={<OrderConfirmation/>}/>
             <Route path='/my-orders' element={<MyOrders/>}/>
 
-              <Route path='https://web-production-d7f28a.up.railway.app/admin/' />
+              <Route path='https://django-production-aa4fa87f.up.railway.app/admin/' />
            
            </Routes>
     </Router>
