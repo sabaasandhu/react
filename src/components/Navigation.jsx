@@ -24,7 +24,7 @@ import { TbUserHeart } from "react-icons/tb";
 
 const Navigation = () => {
   const categories = [
-    { name : 'two piece', url: '/product/to-piece' },
+    { name : 'kaftan', url: '/product/kaftan' },
     { name : 'three piece', url: '/product/three-piece'  },
     { name : 'Linen', url: '/product/linen'  },
     { name : 'Dhanak', url: '/product/dhanak' },
